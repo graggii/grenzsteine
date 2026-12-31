@@ -1,5 +1,5 @@
 // App-Dateien: Netz zuerst, nach 3 s aus dem Speicher. Kartendaten: sofort aus dem Speicher, im Hintergrund erneuern.
-const SHELL='shell-1', TILES='tiles-1', MAX_TILES=6000;
+const SHELL='shell-2', TILES='tiles-1', MAX_TILES=6000;
 const FILES=['./','index.html','style.css','app.js','manifest.webmanifest','icon-192.png','icon-512.png','vendor/maplibre-gl.js','vendor/maplibre-gl.css'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(SHELL).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>![SHELL,TILES].includes(n)).map(n=>caches.delete(n)))).then(()=>self.clients.claim())));

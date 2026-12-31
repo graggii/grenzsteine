@@ -43,3 +43,8 @@ li b{display:block}li small{color:var(--dim);font-size:14px}
 #toast:empty{display:none}
 .me{width:20px;height:20px;border-radius:50%;background:var(--me);border:3px solid #fff;box-shadow:0 0 4px #0008}
 .maplibregl-ctrl-attrib{font-size:11px}
+h2{font-size:16px;margin:14px 0 0}
+h2.firma::before,h2.privat::before{content:"";display:inline-block;width:14px;height:14px;border-radius:3px;margin-right:8px;vertical-align:-1px;background:#00c2e0}h2.privat::before{background:#f0439c}
+.wide{width:100%;margin-top:10px}.wide+.row{margin-top:10px}#sheet p.warn{color:var(--bad);font-weight:600}
+.field{margin:10px 0}select,input[type=text]{font:inherit;width:100%;min-height:48px;border:1px solid var(--line);border-radius:10px;padding:0 10px;background:var(--paper);color:var(--ink)}
+select:focus-visible{outline:3px solid var(--me);outline-offset:2px}legend{margin-bottom:6px}h1,#sheet p,li b,li small{overflow-wrap:anywhere}
